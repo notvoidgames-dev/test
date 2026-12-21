@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title description">
+  <title id="title">Blue cube</title>
+  <desc id="description">Two overlapping blue geometric cubes on a cyan background.</desc>
+
+  <rect width="160" height="160" fill="#59c6d8"/>
+
+  <path d="M0 40L62 55L53 101L0 89Z" fill="#2a748b"/>
+  <path d="M0 89L53 101L44 160L0 160Z" fill="#266f87"/>
+  <path d="M62 55L99 67L90 112L53 101Z" fill="#3ab0c7"/>
+
+  <path d="M18 24L73 11L91 64L36 78Z" fill="#d0edf2"/>
+  <path d="M18 24L73 11L91 64L36 78Z" fill="#73d0e1"/>
+  <path d="M18 24L73 11L91 64L36 78Z" fill="none" stroke="#121f2c" stroke-width="11" stroke-linejoin="round"/>
+
+  <path d="M36 78L91 64L98 119L44 132Z" fill="#3e9cb0"/>
+  <path d="M44 132L98 119L132 160L78 160Z" fill="#1e5871"/>
+
+  <path d="M99 9L151 23L133 75L82 60Z" fill="#77cee0"/>
+  <path d="M99 9L151 23L133 75L82 60Z" fill="none" stroke="#132331" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M82 60L133 75L127 123L78 108Z" fill="#12314a"/>
+  <path d="M133 75L151 23L160 27L160 75Z" fill="#1f6f86"/>
+  <path d="M78 108L127 123L160 160L113 160Z" fill="#24677d"/>
+
+  <path d="M94 48L120 54L113 80L87 74Z" fill="#9adbea"/>
+  <path d="M94 48L120 54L113 80L87 74Z" fill="#1a2b38"/>
+</svg>
